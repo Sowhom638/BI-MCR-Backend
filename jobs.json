@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Full Stack Developer",
+    "company": "TechNova Solutions",
+    "location": "Bangalore, India",
+    "salary": 800000,
+    "jobType": "Full-time (Remote)",
+    "jobDescription": "We are looking for a skilled MERN stack developer to build scalable web applications.",
+    "jobQualification": "Bachelor's in CS/IT or related field; 1+ years of experience with React and Node.js."
+  },
+  {
+    "title": "Frontend Developer",
+    "company": "WebCraft Studios",
+    "location": "Hyderabad, India",
+    "salary": 600000,
+    "jobType": "Full-time (On-site)",
+    "jobDescription": "Join our design-driven team to create responsive and interactive user interfaces.",
+    "jobQualification": "Proficiency in HTML, CSS, JavaScript, and React; portfolio required."
+  },
+  {
+    "title": "Backend Engineer",
+    "company": "DataFlow Inc.",
+    "location": "Pune, India",
+    "salary": 900000,
+    "jobType": "Full-time (Remote)",
+    "jobDescription": "Design and maintain RESTful APIs and microservices using Node.js and MongoDB.",
+    "jobQualification": "Strong knowledge of Node.js, Express, MongoDB, and API security best practices."
+  },
+  {
+    "title": "UI/UX Designer (Part-time)",
+    "company": "PixelEdge Design",
+    "location": "Remote",
+    "salary": 400000,
+    "jobType": "Part-time (Remote)",
+    "jobDescription": "Create wireframes, prototypes, and high-fidelity designs for web and mobile apps.",
+    "jobQualification": "Experience with Figma or Adobe XD; understanding of user-centered design principles."
+  },
+  {
+    "title": "DevOps Intern",
+    "company": "CloudScale Labs",
+    "location": "Mumbai, India",
+    "salary": 300000,
+    "jobType": "Part-time (On-site)",
+    "jobDescription": "Assist in automating deployment pipelines and managing cloud infrastructure.",
+    "jobQualification": "Basic knowledge of Docker, AWS, and CI/CD tools; currently pursuing a degree in CS/IT."
+  },
+  {
+    "title": "Software Developer – Robotics",
+    "company": "RoboInnovate",
+    "location": "Chennai, India",
+    "salary": 750000,
+    "jobType": "Full-time (On-site)",
+    "jobDescription": "Develop embedded software and control systems for autonomous robots.",
+    "jobQualification": "B.Tech in ECE/CS with coursework or projects in robotics, C++, and Python."
+  }
+]
