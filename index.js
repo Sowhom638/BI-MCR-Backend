@@ -83,8 +83,8 @@ res.status(404).json({ error: "Job not Found." });
 
 async function readAllJobs(){
   try {
-    const job = await Job.find();
-    return job;
+    const jobs = await Job.find();
+    return jobs;
     
   } catch (error) {
     throw error;
@@ -92,9 +92,9 @@ async function readAllJobs(){
 }
 app.get("/jobs",async (req, res)=>{
   try {
-    const job = await readAllJobs();
-  if(job.length > 0){
-    res.status(200).json({ message: "Job data founded successfully.", job});
+    const jobs = await readAllJobs();
+  if(jobs.length > 0){
+    res.status(200).json({ message: "Job data founded successfully.", jobs});
   }else{
 res.status(404).json({ error: "Job not Found." });
   }
